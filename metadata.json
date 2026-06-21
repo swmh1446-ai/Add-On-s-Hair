@@ -1,0 +1,6 @@
+{
+  "name": "Add-On's Hair Nails Makeup Studio",
+  "description": "Premium luxury salon experience for Add-On's Hair Nails Makeup Studio, featuring high-quality portfolios, online booking, and an intuitive management dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
